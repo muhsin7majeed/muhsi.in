@@ -89,21 +89,23 @@ const ProjectCard = ({ project, index }: ProjectCardPropTypes) => {
               },
             }}
           >
-            <Tooltip label="View on GitHub" placement="top">
-              <IconButton
-                as={Link}
-                href={project.githubUrl}
-                isExternal
-                aria-label={`View ${project.title} on GitHub`}
-                icon={<Icon as={FiGithub} />}
-                colorScheme="gray"
-                variant="solid"
-                size="lg"
-                transition="transform 0.15s ease"
-                _hover={{ transform: "scale(1.08)" }}
-                _active={{ transform: "scale(0.96)" }}
-              />
-            </Tooltip>
+            {project.githubUrl && (
+              <Tooltip label="View on GitHub" placement="top">
+                <IconButton
+                  as={Link}
+                  href={project.githubUrl}
+                  isExternal
+                  aria-label={`View ${project.title} on GitHub`}
+                  icon={<Icon as={FiGithub} />}
+                  colorScheme="gray"
+                  variant="solid"
+                  size="lg"
+                  transition="transform 0.15s ease"
+                  _hover={{ transform: "scale(1.08)" }}
+                  _active={{ transform: "scale(0.96)" }}
+                />
+              </Tooltip>
+            )}
 
             <Tooltip label="View Live Website" placement="top">
               <IconButton

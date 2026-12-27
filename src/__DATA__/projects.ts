@@ -7,6 +7,8 @@ import {
   SiSqlite,
   SiAstro,
   SiGreensock,
+  SiGodotengine,
+  SiAndroid,
 } from "react-icons/si";
 import { DiJavascript1, DiHtml5, DiCss3 } from "react-icons/di";
 
@@ -15,6 +17,18 @@ import { AiOutlineApi } from "react-icons/ai";
 import { ImEarth } from "react-icons/im";
 
 const PROJECTS_DATA: Project[] = [
+  {
+    id: 6,
+    title: "Project PTKRA",
+    description:
+      "A relaxed taxi game by the sea, set on the roads of northern Alappuzha, Kerala. In free beta for Android, Windows and Linux.",
+    image: "/assets/ptkra.webp",
+    websiteUrl: "https://kadha.org/ptkra/",
+    tags: [
+      { name: "Godot", icon: SiGodotengine, color: "#478CBF" },
+      { name: "Android", icon: SiAndroid, color: "#3DDC84" },
+    ],
+  },
   {
     id: 4,
     title: "Padam",
@@ -51,7 +65,7 @@ const PROJECTS_DATA: Project[] = [
     id: 1,
     title: "World's on Fire",
     description:
-      "An arcade 2d shooter game built with React, PixiJS, and TypeScript.",
+      "An arcade 2D shooter built with React, PixiJS, and TypeScript.",
     image: "/assets/wof-landing.png",
     githubUrl: "https://github.com/muhsin7majeed/worlds-on-fire",
     websiteUrl: "https://wof.muhsi.in/",
@@ -81,13 +95,13 @@ const PROJECTS_DATA: Project[] = [
     id: 3,
     title: "Genre.live",
     description:
-      "Simple music genre finder with Fast.fm API. No login, no paywall, no ads & no tracking.",
+      "Simple music genre finder with the Last.fm API. No login, no paywall, no ads & no tracking.",
     image: "/assets/genre.live.png",
     githubUrl: "https://github.com/muhsin7majeed/genre.live",
     websiteUrl: "https://gl.muhsi.in/",
     tags: [
       { name: "VanillaJs", icon: DiJavascript1, color: "#F7DF1E" },
-      { name: "Fast.fm API", icon: AiOutlineApi, color: "#D51007" },
+      { name: "Last.fm API", icon: AiOutlineApi, color: "#D51007" },
       { name: "Open-source", icon: ImEarth, color: "#4CAF50" },
     ],
   },

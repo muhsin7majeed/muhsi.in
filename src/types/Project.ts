@@ -5,7 +5,7 @@ export interface Project {
   title: string;
   description: string;
   image: string;
-  githubUrl: string;
+  githubUrl?: string;
   websiteUrl: string;
   tags: {
     name: string;
