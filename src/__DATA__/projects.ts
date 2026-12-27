@@ -17,12 +17,12 @@ import { ImEarth } from "react-icons/im";
 const PROJECTS_DATA: Project[] = [
   {
     id: 4,
-    title: "Kadha.org",
+    title: "Padam",
     description:
       "A privacy-focused movie and TV show tracker that doesn't sell your viewing habits to advertisers. Track what you've watched, save what you want to see, and actually own your data.",
-    image: "/assets/kadha-landing.png",
+    image: "/assets/padam-landing.png",
     githubUrl: "https://github.com/muhsin7majeed/kadha",
-    websiteUrl: "https://kadha.org/",
+    websiteUrl: "https://padam.kadha.org/",
     tags: [
       { name: "React", icon: SiReact, color: "#61DAFB" },
       { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
